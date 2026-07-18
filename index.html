@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chiranjivi Multispeciality Hospital | Bikaner</title>
+<meta name="description" content="Chiranjivi Multispeciality Hospital, Gangashahar Road, Bikaner — Gynaecology, Obstetrics & Paediatric care under Dr. Vandana Mittal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F9FB;
+    --bg-2:#EDF3F6;
+    --panel:#FFFFFF;
+    --glass:rgba(255,255,255,0.72);
+    --glass-brd:rgba(15,35,45,0.09);
+    --glass-brd-strong:rgba(13,148,136,0.45);
+    --cyan:#0D9488;
+    --cyan-deep:#0B7A70;
+    --cyan-soft:#CFF3EE;
+    --violet:#6D5CE0;
+    --rose:#E0577A;
+    --text:#0F1B24;
+    --text-soft:#4C5C68;
+    --text-dim:#8896A0;
+    --line:rgba(15,35,45,0.07);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    background-image:
+      radial-gradient(ellipse 900px 500px at 15% -5%, rgba(13,148,136,0.10), transparent 60%),
+      radial-gradient(ellipse 800px 600px at 100% 10%, rgba(109,92,224,0.09), transparent 55%),
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:100% 100%, 100% 100%, 52px 52px, 52px 52px;
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    font-size:16.5px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.display{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:600;
+    color:var(--text);
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  p{margin:0;color:var(--text-soft);}
+  a{color:inherit;text-decoration:none;}
+  img,svg{display:block;max-width:100%;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 28px;}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:500;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-size:12px;
+    color:var(--cyan-deep);
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px 2px rgba(13,148,136,0.5);}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:13px 26px;
+    border-radius:10px;
+    font-weight:600;
+    font-size:15px;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:all .2s ease;
+    font-family:'Inter',sans-serif;
+  }
+  .btn-primary{background:var(--cyan);color:#fff;box-shadow:0 10px 24px -10px rgba(13,148,136,0.55);}
+  .btn-primary:hover{background:var(--cyan-deep);box-shadow:0 14px 30px -10px rgba(13,148,136,0.6);transform:translateY(-2px);}
+  .btn-ghost{background:var(--glass);border-color:var(--glass-brd);color:var(--text);backdrop-filter:blur(10px);}
+  .btn-ghost:hover{border-color:var(--glass-brd-strong);background:#fff;}
+
+  .glass{
+    background:var(--glass);
+    border:1px solid var(--glass-brd);
+    border-radius:18px;
+    backdrop-filter:blur(14px);
+    box-shadow:0 20px 50px -30px rgba(15,35,45,0.18);
+  }
+
+  /* ---------- Header ---------- */
+  header{position:sticky;top:0;z-index:50;padding:16px 0;}
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:12px 22px;max-width:1200px;margin:0 auto;
+    background:rgba(255,255,255,0.78);
+    border:1px solid var(--glass-brd);
+    border-radius:14px;
+    backdrop-filter:blur(16px);
+    box-shadow:0 10px 30px -20px rgba(15,35,45,0.2);
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand-mark{width:38px;height:38px;flex-shrink:0;}
+  .brand-text .name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16.5px;color:var(--text);line-height:1.2;}
+  .brand-text .tag{font-size:11.5px;color:var(--text-dim);font-family:'JetBrains Mono',monospace;letter-spacing:.02em;}
+  nav.links{display:flex;gap:8px;align-items:center;}
+  nav.links a{font-weight:500;font-size:14px;color:var(--text-soft);padding:9px 14px;border-radius:8px;transition:all .15s ease;}
+  nav.links a:hover{color:var(--cyan-deep);background:rgba(13,148,136,0.08);}
+  .nav-cta{display:flex;align-items:center;gap:10px;}
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;color:var(--text);}
+  @media(max-width:920px){
+    nav.links{display:none;}
+    .menu-toggle{display:block;}
+    .nav-cta .btn span.long{display:none;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{padding:90px 0 60px;position:relative;overflow:hidden;}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+  .hero h1{font-size:48px;line-height:1.1;}
+  .hero h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .hero p.lede{margin-top:20px;font-size:18px;color:var(--text-soft);max-width:46ch;}
+  .hero .cta-row{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;}
+  .stat-strip{display:flex;gap:0;margin-top:44px;border-top:1px solid var(--line);padding-top:26px;}
+  .stat-strip div{flex:1;padding-right:20px;}
+  .stat-strip .num{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:26px;color:var(--cyan-deep);}
+  .stat-strip .lab{font-size:12.5px;color:var(--text-dim);margin-top:4px;font-family:'JetBrains Mono',monospace;}
+  .hero-art{position:relative;}
+  .hero-photo{
+    border-radius:22px;overflow:hidden;position:relative;
+    border:1px solid var(--glass-brd);
+    box-shadow:0 30px 70px -30px rgba(15,35,45,0.35);
+  }
+  .hero-photo img{width:100%;height:420px;object-fit:cover;display:block;}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(15,27,36,0) 45%, rgba(6,15,20,0.72) 100%);}
+  .hero-badge{
+    position:absolute;bottom:18px;left:18px;right:18px;z-index:2;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 16px;border-radius:12px;
+    background:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.6);
+  }
+  .hero-badge .l{display:flex;align-items:center;gap:10px;}
+  .hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px 3px rgba(13,148,136,0.5);animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+  .hero-badge .t{font-size:13px;font-weight:600;color:var(--text);}
+  .hero-badge .s{font-size:11px;color:var(--text-soft);font-family:'JetBrains Mono',monospace;}
+  @media(max-width:920px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero h1{font-size:34px;}
+    .stat-strip{flex-wrap:wrap;gap:20px;}
+    .stat-strip div{flex:1 1 40%;padding-right:0;}
+  }
+
+  /* ---------- ECG divider ---------- */
+  .ecg-divider{padding:6px 0;overflow:hidden;}
+  .ecg-divider svg{width:100%;height:46px;display:block;}
+  .ecg-line{stroke:var(--cyan);stroke-width:1.6;fill:none;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.5s ease forwards infinite;opacity:0.6;}
+  @keyframes draw{to{stroke-dashoffset:0;}}
+
+  /* ---------- Section shell ---------- */
+  section{padding:76px 0;}
+  .sec-head{max-width:640px;margin-bottom:48px;}
+  .sec-head h2{font-size:32px;margin-top:12px;}
+  .sec-head p{margin-top:14px;font-size:16.5px;}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+
+  /* ---------- Gallery ---------- */
+  .gallery-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:220px 220px;gap:16px;}
+  .gallery-grid a{grid-row:span 2;}
+  .g-item{border-radius:16px;overflow:hidden;position:relative;border:1px solid var(--glass-brd);height:100%;}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+  .g-item:hover img{transform:scale(1.06);}
+  .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,15,20,0.82) 100%);}
+  .g-cap{position:absolute;left:14px;right:14px;bottom:12px;z-index:2;}
+  .g-cap .t{font-size:13.5px;font-weight:600;color:#fff;}
+  .g-cap .s{font-size:11px;color:var(--cyan-soft);font-family:'JetBrains Mono',monospace;margin-top:2px;}
+  @media(max-width:860px){
+    .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px;}
+    .gallery-grid a:first-child{grid-column:span 2;grid-row:span 1;height:220px;}
+  }
+  .gallery-note{margin-top:18px;font-size:13px;color:var(--text-dim);font-family:'JetBrains Mono',monospace;}
+
+  /* ---------- Journey (tech timeline) ---------- */
+  .journey-track{position:relative;padding-top:10px;}
+  .journey-line{position:absolute;top:38px;left:0;right:0;height:1px;background:linear-gradient(90deg, transparent, var(--glass-brd) 8%, var(--glass-brd) 92%, transparent);}
+  .journey-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;}
+  .j-step{position:relative;padding-top:56px;}
+  .j-node{position:absolute;top:22px;left:0;width:32px;height:32px;border-radius:50%;background:#fff;border:1.5px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--cyan-deep);box-shadow:0 0 16px rgba(13,148,136,0.22);}
+  .j-step h3{font-size:17px;margin-top:4px;}
+  .j-step p{margin-top:8px;font-size:14px;}
+  @media(max-width:860px){
+    .journey-row{grid-template-columns:1fr;gap:34px;}
+    .journey-line{display:none;}
+  }
+
+  /* ---------- Specialities ---------- */
+  .card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .spec-card{
+    padding:28px 22px;
+    position:relative;
+    transition:border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .spec-card:hover{border-color:var(--glass-brd-strong);transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(13,148,136,0.3);}
+  .spec-card .ic{width:42px;height:42px;margin-bottom:18px;color:var(--cyan-deep);}
+  .spec-card h3{font-size:18px;}
+  .spec-card p{margin-top:10px;font-size:14px;}
+  .spec-card .idx{position:absolute;top:20px;right:22px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-dim);}
+  @media(max-width:980px){.card-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.card-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Doctor ---------- */
+  .doctor-panel{display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;}
+  .doctor-photo{position:relative;min-height:100%;}
+  .doctor-photo img{width:100%;height:100%;min-height:380px;object-fit:cover;}
+  .doctor-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg, transparent 55%, rgba(255,255,255,0.3) 100%);}
+  .doctor-content{padding:44px 42px;}
+  .doctor-content h3{font-size:27px;margin-top:10px;}
+  .doctor-content .quals{color:var(--cyan-deep);font-size:14px;margin-top:6px;font-family:'JetBrains Mono',monospace;letter-spacing:.02em;}
+  .doctor-content p.bio{margin-top:18px;font-size:15.5px;max-width:54ch;}
+  .doctor-content .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+  .doctor-content .tags span{border:1px solid var(--glass-brd);padding:7px 14px;border-radius:999px;font-size:12.5px;color:var(--text-soft);font-family:'JetBrains Mono',monospace;}
+  @media(max-width:860px){
+    .doctor-panel{grid-template-columns:1fr;}
+    .doctor-photo img{min-height:260px;}
+  }
+
+  /* ---------- Facility strip ---------- */
+  .facility-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;}
+  .fac-item{padding:24px;text-align:left;}
+  .fac-item .num{font-family:'JetBrains Mono',monospace;color:var(--cyan-deep);font-size:13px;margin-bottom:14px;}
+  .fac-item h4{font-size:16px;}
+  .fac-item p{font-size:13.5px;margin-top:8px;}
+  @media(max-width:980px){.facility-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.facility-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Contact ---------- */
+  .contact-panel{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;}
+  .contact-info{padding:48px 44px;}
+  .contact-info h2{font-size:29px;margin-top:12px;}
+  .contact-info p.addr{margin-top:16px;font-size:15.5px;max-width:40ch;}
+  .contact-list{margin-top:26px;display:flex;flex-direction:column;gap:14px;}
+  .contact-list a, .contact-list div{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--text);}
+  .contact-list a:hover{color:var(--cyan-deep);}
+  .contact-list .ic{width:20px;height:20px;flex-shrink:0;color:var(--cyan-deep);}
+  .contact-info .cta-row{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;}
+  .map-embed{min-height:400px;position:relative;}
+  .map-embed iframe{width:100%;height:100%;border:0;min-height:400px;display:block;}
+  @media(max-width:860px){.contact-panel{grid-template-columns:1fr;} .map-embed{height:320px;}}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line);padding:34px 0;}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+  footer .f-brand{display:flex;align-items:center;gap:10px;}
+  footer .f-brand span{font-family:'Space Grotesk',sans-serif;font-weight:600;color:var(--text);font-size:14.5px;}
+  footer .f-note{font-size:12.5px;color:var(--text-dim);font-family:'JetBrains Mono',monospace;}
+  footer .f-links{display:flex;gap:20px;font-size:13.5px;color:var(--text-soft);}
+  footer .f-links a:hover{color:var(--cyan-deep);}
+
+  /* ---------- Mobile menu ---------- */
+  .mobile-menu{display:none;position:fixed;inset:0;background:var(--bg);z-index:100;padding:24px 28px;flex-direction:column;}
+  .mobile-menu.open{display:flex;}
+  .mobile-menu .top{display:flex;justify-content:space-between;align-items:center;}
+  .mobile-menu nav{display:flex;flex-direction:column;gap:24px;margin-top:50px;}
+  .mobile-menu nav a{font-family:'Space Grotesk',sans-serif;font-size:24px;color:var(--text);}
+
+  /* ---------- Reveal on scroll ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" fill="none" stroke="#0D9488" stroke-width="1.4" opacity="0.5"/>
+        <path d="M24 8 C15 8 9 15 9 24 C9 33 15 40 24 40 C33 40 39 33 39 24 C39 15 33 8 24 8Z" fill="none" stroke="#0D9488" stroke-width="1.4"/>
+        <rect x="21.2" y="15" width="5.6" height="18" rx="1.4" fill="#0D9488"/>
+        <rect x="15" y="21.2" width="18" height="5.6" rx="1.4" fill="#0D9488"/>
+      </svg>
+      <div class="brand-text">
+        <div class="name">Chiranjivi Hospital</div>
+        <div class="tag">GANGASHAHAR RD · BIKANER</div>
+      </div>
+    </a>
+    <nav class="links">
+      <a href="#gallery">Hospital</a>
+      <a href="#journey">Care journey</a>
+      <a href="#specialities">Specialities</a>
+      <a href="#doctor">Doctor</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:+918005933696">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11.4 21 3 12.6 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" fill="#fff"/></svg>
+        <span class="long">Call now</span>
+      </a>
+      <button class="menu-toggle" onclick="document.getElementById('mmenu').classList.add('open')" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mmenu">
+  <div class="top">
+    <div class="brand-text"><div class="name" style="font-size:15px;">Chiranjivi Hospital</div></div>
+    <button class="menu-toggle" style="display:block;" onclick="document.getElementById('mmenu').classList.remove('open')" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav>
+    <a href="#gallery" onclick="document.getElementById('mmenu').classList.remove('open')">Hospital</a>
+    <a href="#journey" onclick="document.getElementById('mmenu').classList.remove('open')">Care journey</a>
+    <a href="#specialities" onclick="document.getElementById('mmenu').classList.remove('open')">Specialities</a>
+    <a href="#doctor" onclick="document.getElementById('mmenu').classList.remove('open')">Doctor</a>
+    <a href="#contact" onclick="document.getElementById('mmenu').classList.remove('open')">Contact</a>
+    <a href="tel:+918005933696" style="color:var(--cyan-deep);">+91-80059 33696</a>
+  </nav>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Bikaner · 24×7 multispeciality care</span>
+        <h1 style="margin-top:16px;">Every mother, every child —<br><span class="grad">modern and trusted</span> care</h1>
+        <p class="lede">Located on Gangashahar Road, near the Kia Showroom, Chiranjivi Multispeciality Hospital offers expert gynaecology, obstetric and paediatric care under Dr. Vandana Mittal.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+918005933696">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11.4 21 3 12.6 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" fill="#fff"/></svg>
+            Call to book an appointment
+          </a>
+          <a class="btn btn-ghost" href="#specialities">View specialities</a>
+        </div>
+        <div class="stat-strip">
+          <div><div class="num">2</div><div class="lab">Helpline numbers</div></div>
+          <div><div class="num">24×7</div><div class="lab">Emergency service</div></div>
+          <div><div class="num">3+</div><div class="lab">Specialities</div></div>
+          <div><div class="num">100%</div><div class="lab">Women & child focused</div></div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1764885518098-781b23d50e7f?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Modern hospital building (representative image)" loading="lazy">
+          <div class="hero-badge">
+            <div class="l">
+              <span class="dot"></span>
+              <div>
+                <div class="t">Open now · 24×7 emergency</div>
+                <div class="s">Gangashahar Rd, Bikaner</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ecg-divider">
+    <svg viewBox="0 0 1200 46" preserveAspectRatio="none">
+      <path class="ecg-line" d="M0 23 H420 L450 23 L465 6 L482 40 L498 23 L520 23 L535 12 L548 30 L562 23 H1200"/>
+    </svg>
+  </div>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Our hospital</span>
+        <h2>A look inside the campus</h2>
+        <p>Modern facilities in a clean, safe environment — a comfortable experience for every patient.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <a class="g-item" href="tel:+918005933696">
+          <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Hospital building" loading="lazy">
+          <div class="g-cap"><div class="t">Hospital building</div><div class="s">GANGASHAHAR ROAD, BIKANER</div></div>
+        </a>
+        <a class="g-item" href="#specialities">
+          <img src="https://images.unsplash.com/photo-1758691463080-30a990ef61bb?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Paediatric consultation" loading="lazy">
+          <div class="g-cap"><div class="t">Paediatric consultation</div><div class="s">PAEDIATRIC OPD</div></div>
+        </a>
+        <a class="g-item" href="#doctor">
+          <img src="https://images.unsplash.com/photo-1741900459998-da424a44042e?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Prenatal checkup" loading="lazy">
+          <div class="g-cap"><div class="t">Prenatal checkup</div><div class="s">OBSTETRIC CARE</div></div>
+        </a>
+        <a class="g-item" href="#contact">
+          <img src="https://images.unsplash.com/photo-1710698936989-500f359c6482?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Patient ward" loading="lazy">
+          <div class="g-cap"><div class="t">Comfortable wards</div><div class="s">PATIENT ROOMS</div></div>
+        </a>
+      </div>
+      <div class="gallery-note">Note: these are representative images. Send us real hospital photos and we'll swap them in right away.</div>
+    </div>
+  </section>
+
+  <!-- CARE JOURNEY -->
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Care pathway</span>
+        <h2>From pregnancy to childhood, in one system</h2>
+        <p>Every family's journey is supported across four stages — from the very start to a healthy, growing child.</p>
+      </div>
+      <div class="journey-track reveal">
+        <div class="journey-line"></div>
+        <div class="journey-row">
+          <div class="j-step"><div class="j-node">01</div><h3>Prenatal checkups</h3><p>Regular antenatal checkups, ultrasounds and nutrition guidance</p></div>
+          <div class="j-step"><div class="j-node">02</div><h3>Safe delivery</h3><p>Normal and caesarean delivery by an experienced team</p></div>
+          <div class="j-step"><div class="j-node">03</div><h3>Newborn care</h3><p>Essential monitoring after birth and recovery support for mothers</p></div>
+          <div class="j-step"><div class="j-node">04</div><h3>Child health</h3><p>Vaccinations, growth tracking and paediatric consultations</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALITIES -->
+  <section id="specialities">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Specialities</span>
+        <h2>Multispeciality care, under one roof</h2>
+        <p>From gynaecology and obstetrics to paediatrics — a team of qualified specialists looking after your family's health.</p>
+      </div>
+      <div class="card-grid reveal">
+        <div class="spec-card glass">
+          <span class="idx">01</span>
+          <svg class="ic" viewBox="0 0 46 46"><circle cx="23" cy="15" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 40c0-9 6-15 14-15s14 6 14 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Gynaecology & Obstetrics</h3>
+          <p>Antenatal care, normal and caesarean delivery, women's health checkups</p>
+        </div>
+        <div class="spec-card glass">
+          <span class="idx">02</span>
+          <svg class="ic" viewBox="0 0 46 46"><circle cx="23" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 21c-8 0-13 5-13 13v6h26v-6c0-8-5-13-13-13Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <h3>Paediatrics</h3>
+          <p>From newborns to teens — vaccinations and growth & development consultations</p>
+        </div>
+        <div class="spec-card glass">
+          <span class="idx">03</span>
+          <svg class="ic" viewBox="0 0 46 46"><rect x="10" y="10" width="26" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 16v14M16 23h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>General Medicine</h3>
+          <p>Treatment for fever, infections and lifestyle-related conditions</p>
+        </div>
+        <div class="spec-card glass">
+          <span class="idx">04</span>
+          <svg class="ic" viewBox="0 0 46 46"><path d="M23 8 L28 20 L40 20 L30 27 L34 39 L23 31 L12 39 L16 27 L6 20 L18 20 Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <h3>24×7 Emergency Care</h3>
+          <p>Round-the-clock emergency medical assistance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR -->
+  <section id="doctor">
+    <div class="wrap">
+      <div class="doctor-panel glass reveal">
+        <div class="doctor-photo">
+          <img src="https://images.unsplash.com/photo-1758691463080-30a990ef61bb?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Doctor consultation (representative image)" loading="lazy">
+        </div>
+        <div class="doctor-content">
+          <span class="eyebrow">Specialist doctor</span>
+          <h3>Dr. Vandana Mittal</h3>
+          <div class="quals">MBBS · MS · DMAS · FMAS</div>
+          <p class="bio">With years of experience in gynaecology and obstetrics, Dr. Vandana Mittal leads care for women and newborns at Chiranjivi Multispeciality Hospital. Known across Bikaner for her clear communication and safe, patient-first delivery care.</p>
+          <div class="tags">
+            <span>Obstetrics & gynaecology</span>
+            <span>Laparoscopic surgery</span>
+            <span>High-risk pregnancy</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+919980921628">Book an appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITIES -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Why choose us</span>
+        <h2>Care that earns your trust</h2>
+      </div>
+      <div class="facility-grid reveal">
+        <div class="fac-item glass">
+          <div class="num">/ 01</div>
+          <h4>Experienced specialists</h4>
+          <p>A qualified medical team led by Dr. Vandana Mittal</p>
+        </div>
+        <div class="fac-item glass">
+          <div class="num">/ 02</div>
+          <h4>24×7 availability</h4>
+          <p>Support available at all times for emergencies</p>
+        </div>
+        <div class="fac-item glass">
+          <div class="num">/ 03</div>
+          <h4>On-time consultations</h4>
+          <p>Well-organised appointments with minimal wait times</p>
+        </div>
+        <div class="fac-item glass">
+          <div class="num">/ 04</div>
+          <h4>Compassionate care</h4>
+          <p>Warm, respectful treatment for every patient and family</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-panel glass reveal">
+        <div class="contact-info">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Call today to book your appointment</h2>
+          <p class="addr">Chiranjivi Multispeciality Hospital, Gangashahar Road, near Kia Showroom, in front of Government Urban CHC Hospital, Gangashahar, Bikaner, Rajasthan</p>
+          <div class="contact-list">
+            <a href="tel:+918005933696">
+              <svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11.4 21 3 12.6 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.8"/></svg>
+              +91-80059 33696
+            </a>
+            <a href="tel:+919980921628">
+              <svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11.4 21 3 12.6 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.8"/></svg>
+              +91-99809 21628
+            </a>
+            <div>
+              <svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11.5C5 5.9 8.1 3 12 3s7 2.9 7 6.5C19 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>
+              Gangashahar Road, near Kia Showroom, Bikaner
+            </div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+918005933696">Call now</a>
+            <a class="btn btn-ghost" href="https://www.mappls.com/k8c1cn" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <div class="map-embed">
+          <iframe title="Chiranjivi Multispeciality Hospital location map" loading="lazy" src="https://www.google.com/maps?q=Chiranjivi+Multispeciality+Hospital+Gangashahar+Road+Bikaner+Rajasthan&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">
+      <svg width="24" height="24" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="none" stroke="#0D9488" stroke-width="1.4" opacity="0.5"/><rect x="21.2" y="15" width="5.6" height="18" rx="1.4" fill="#0D9488"/><rect x="15" y="21.2" width="18" height="5.6" rx="1.4" fill="#0D9488"/></svg>
+      <span>Chiranjivi Multispeciality Hospital</span>
+    </div>
+    <div class="f-links">
+      <a href="#gallery">Hospital</a>
+      <a href="#specialities">Specialities</a>
+      <a href="#doctor">Doctor</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="f-note">© 2026 CHIRANJIVI HOSPITAL · GANGASHAHAR RD, BIKANER</div>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); observer.unobserve(e.target); } });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
